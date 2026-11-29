@@ -29,5 +29,4 @@ I build machine learning and data systems, and I care about making them **trustw
 
 ## 📫 Connect
 
-<!-- Add your LinkedIn URL below -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rodrigo%20Cardoso-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rodrigo%20Cardoso-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigo-cardoso-3580542a0/)
